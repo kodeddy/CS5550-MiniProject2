@@ -30,3 +30,5 @@ huggingface/
 .idea/
 .DS_Store
 Thumbs.db
+
+bert_embeddings.npz
